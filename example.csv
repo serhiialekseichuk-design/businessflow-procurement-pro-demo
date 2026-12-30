@@ -1,0 +1,3 @@
+order_id,line,unit,ordered,received,invoiced,currency,agreed_unit_price,invoiced_unit_price,amount_to_review
+PO-0001,1,kg,1000,800,1000,USD,5.00,5.00,1000.00
+PO-0002,1,kg,1000,1000,1000,USD,5.00,5.75,750.00
